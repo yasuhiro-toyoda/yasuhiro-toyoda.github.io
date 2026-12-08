@@ -336,6 +336,8 @@ Artifactsの「外部共有」は、リンクを知っている人が閲覧で�
 | Claude Science（ベータ） | メニュー名を確認。設定値は未確認                                   |
 | Claude Academy           | メニュー名を確認。設定値は未確認                                   |
 
+**Claude Designの提供終了について：** 単独版のClaude Design（claude.ai/design）は2026年12月14日に終了予定です。新しいデザインはClaudeのArtifactsから作成できます。旧版に残したいプロジェクトがある場合は、終了前に移行するかダウンロードしてください。チャットやコメントは移行されないため、必要な内容は別途保存してください。[Anthropic公式の移行案内](https://support.claude.com/ja/articles/17440474)
+
 ## プラグイン
 {: #plugins}
 
