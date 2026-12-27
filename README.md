@@ -163,7 +163,7 @@ python scripts/check_post_layout.py
 python scripts/check_publication_dates.py
 ~~~
 
-日付の検査は`tests/fixtures/published-post-urls.json`の既存24記事のURL、本文・一覧・フィードの日時、canonical・OG URLを照合します。
+日付の検査は`tests/fixtures/published-post-urls.json`の既存23記事のURL、本文・一覧・フィードの日時、canonical・OG URLを照合します。
 `tests/test_publication_dates.rb`はUTC/JSTの両環境で深夜・午前9時前後・月末・年始の記事を生成し、新記事の日付とURLがJSTで一致することを確認します。
 本文内のリンク（カード・相対URL・フラグメントを含む）と見出し階層も生成後の検査対象です。
 
