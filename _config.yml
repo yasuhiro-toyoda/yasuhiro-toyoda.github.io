@@ -36,6 +36,7 @@ exclude:
   - vendor
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
 defaults:
   - scope:
       path: ""
