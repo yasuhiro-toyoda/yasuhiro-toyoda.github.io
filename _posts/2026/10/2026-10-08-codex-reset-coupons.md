@@ -9,10 +9,10 @@ tags:
   - update
 thumbnail: /assets/images/blog/2026-10-08-codex-reset-coupons/thumbnail.png
 thumbnail_alt: "Codexのリセット券をiPhoneで確認する様子を描いたイラスト"
-excerpt: "職場のアカウントで気づいたCodexのリセット券。自分のiPhoneでも、Web版の設定から残数と期限を確認できました。"
+excerpt: "Codexのリセット券は、iPhoneからも確認できるのか。Web版の設定から、残数と期限を確認できました。"
 ---
 
-職場のアカウントでCodexのリセット券を確認し、自分のアカウントにもあるか調べてみました。
+Codexのリセット券が自分のアカウントにもあるか、調べてみました。
 
 iOSアプリでは見つけられませんでしたが、iPhoneのブラウザでChatGPTにログインすると確認できました。2026年10月8日時点の、私の環境での記録です。
 
